@@ -1,0 +1,4 @@
+-- INSERT INTO users (name, email, balance, created_at) VALUES
+--                                                          ('John Doe', 'john.doe@example.com', 1000.00, CURRENT_TIMESTAMP),
+--                                                          ('Jane Smith', 'jane.smith@example.com', 1500.50, CURRENT_TIMESTAMP),
+--                                                          ('Bob Johnson', 'bob.johnson@example.com', 750.25, CURRENT_TIMESTAMP);
